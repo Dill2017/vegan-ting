@@ -1,0 +1,11 @@
+node_modules/
+.venv/
+.apx/
+.build/
+.git/
+.databricks/
+.tanstack/
+*.egg-info/
+__pycache__/
+.env
+.env.*

@@ -1,0 +1,1 @@
+command: ["uvicorn", "vegan_ting.backend.app:app", "--workers", "2"]

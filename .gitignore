@@ -1,0 +1,41 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# version file (un-ignore for deployment)
+# src/vegan_ting/_version.py
+
+# metadata file (un-ignore for deployment)
+# src/vegan_ting/_metadata.py
+
+# build files
+dist
+
+# js-related
+node_modules/
+.tanstack
+
+# env files
+.env
+.env.local
+.env.*
+
+# mac
+.DS_Store
+
+# DABs 
+.databricks
+
+# apx
+.apx/
+
+# UI dist folder (un-ignore for deployment — built by `apx build`)
+# src/vegan_ting/__dist__/screenshot_page.py
+screenshot_top.png
